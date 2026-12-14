@@ -1,0 +1,13 @@
+{
+  "name": "地牢方块 Dungeon Blocks",
+  "author": "柒月凉",
+  "version": "0.6.0",
+  "description": "在原版工具栏中添加地牢方块：死亡、治疗、传送、赐福与四方向推进。支持连续画笔及像素铁笼图标。",
+  "iconPath": "art/12.png",
+  "GUID": "LOCALMOD_FUNCTIONAL_TILES",
+  "ModType": "COMPILED_NEOMOD",
+  "UsePublicizedAssembly": false,
+  "Dependencies": [],
+  "OptionalDependencies": [],
+  "IncompatibleWith": []
+}
